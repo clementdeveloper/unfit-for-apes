@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Unfit for Apes</title>
-<meta name="claude:search" content="Website of Unfit for Apes, a VR party game for Meta Quest where apes with long arms try to survive in a lab that drops, floods and wrecks their houses. Shows cover art, in-game pictures, ten game modes, items to throw, the playroom, all 39 events, the pits and the skins. Purple, lava red, teal and hazard yellow cartoon look.">
+<meta name="claude:search" content="Website of Unfit for Apes, a VR party game for Meta Quest where apes with long arms try to survive in a lab that drops, floods and wrecks their houses. Shows cover art, in-game pictures, fourteen game modes, items to throw, the playroom and parkour hall, all 35 events, the pits and the skins. Purple, lava red, teal and hazard yellow cartoon look.">
 <meta name="description" content="A VR party game for Meta Quest. You are an ape, you live in a house, and the lab wants to see what breaks first."><meta property="og:title" content="Unfit for Apes"><meta property="og:description" content="A VR party game for Meta Quest. You are an ape, you live in a house, and the lab wants to see what breaks first."><meta property="og:image" content="https://clementdeveloper.github.io/unfit-for-apes/cover.jpg"><meta property="og:url" content="https://clementdeveloper.github.io/unfit-for-apes/"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="icon.png">
 <style>
@@ -35,19 +35,24 @@ nav a{padding:10px 18px;border-radius:99px;background:#1e1430d9;text-decoration:
 .move{display:flex;gap:10px;justify-content:center}.move button{width:56px;height:48px;border:0;border-radius:14px;background:var(--lava);color:#fff;font:400 24px "Titan One",sans-serif;cursor:pointer}
 </style>
 <section class="shots" aria-label="Pictures from the game"><div class="reel" id="reel" tabindex="0">
-<img src="shot-roofs.jpg" alt="Ten painted houses on hanging lawns around a round platform, lava underneath">
-<img src="shot-ball.jpg" alt="A wrecking ball next to a pink house that lost two walls">
-<img src="shot-podium.jpg" alt="Three apes on a stage with the banner: Moist Kevin is the least unfit">
-<img src="shot-slabs.jpg" alt="Sixteen coloured slabs hanging above a floor of spikes">
-<img src="shot-middle.jpg" alt="View from the middle platform past the climbing tower to the houses"></div>
+<img src="shot-crown.jpg" alt="A golden ape with a big crown, three others reach for it">
+<img src="shot-slimed.jpg" alt="Three green slimed apes chase a pastel one across a lawn">
+<img src="shot-belt.jpg" alt="Apes on a conveyor belt, a huge red crusher with teeth behind them" loading="lazy">
+<img src="shot-ships.jpg" alt="Nine small house boats on ropes above a floor of spikes" loading="lazy">
+<img src="shot-rip.jpg" alt="A burning monster ape grabs a cow-print ape in the dark" loading="lazy">
+<img src="shot-dry.jpg" alt="Apes on tall tiled pillars above rising water" loading="lazy">
+<img src="shot-home.jpg" alt="Three apes on the deck of a purple house boat" loading="lazy">
+<img src="shot-ball.jpg" alt="A wrecking ball next to a pink house that lost two walls" loading="lazy">
+<img src="shot-freeze.jpg" alt="Apes hold still under a red traffic light" loading="lazy">
+<img src="shot-slabs.jpg" alt="Sixteen coloured slabs hanging above a floor of spikes" loading="lazy"></div>
 <div class="move"><button id="prev" aria-label="Previous picture">&lt;</button><button id="next" aria-label="Next picture">&gt;</button></div></section>
 <style>
-#play{background:var(--teal)}.modes{list-style:none;margin:28px 0 0;padding:0;border-top:4px solid #0b5a60}
+#play{background:var(--teal)}.on{margin-top:14px;font-size:20px;font-weight:800}.modes{list-style:none;margin:28px 0 0;padding:0;border-top:4px solid #0b5a60}
 .modes li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr) 48px;gap:6px 24px;align-items:baseline;padding:16px 0;border-bottom:4px solid #0b5a60}
 .modes h3{font-size:clamp(22px,3.4vw,32px)}.modes span{font-weight:800;color:var(--sun)}
 @media(max-width:640px){.modes li{grid-template-columns:minmax(0,1fr) auto}.modes p{grid-column:1/-1;grid-row:2}}
 </style>
-<section class="band" id="play"><div class="in"><h2>You are an ape. You have arms. That's it.</h2><ul class="modes" id="modes"></ul></div></section>
+<section class="band" id="play"><div class="in"><h2>You are an ape. You have arms. That's it.</h2><p class="on">Up to 10 apes online. Jump into a room, or give your friends a code.</p><ul class="modes" id="modes"></ul></div></section>
 <style>
 #items{background:var(--plum)}.bad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
 .bad figure{margin:0;background:var(--night);border-radius:18px;padding:18px 18px 20px}.bad img{width:min(100%,210px);margin:auto}.bad figcaption{font:400 24px/1.1 "Titan One",sans-serif;margin-top:10px}.bad p{margin-top:4px}
@@ -64,7 +69,7 @@ nav a{padding:10px 18px;border-radius:99px;background:#1e1430d9;text-decoration:
 .names b{background:#1e1430;color:var(--milk);padding:6px 14px;border-radius:10px;font-weight:800;font-size:15px}.names b:nth-child(4n){background:var(--lava)}.names b:nth-child(7n){background:var(--teal)}
 @media(max-width:760px){.ev{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="events"><div class="in ev"><div class="n big">39</div><div><h2>ways to ruin your day</h2><div class="names" id="names"></div></div></div></section>
+<section class="band" id="events"><div class="in ev"><div class="n big">35</div><div><h2>ways to ruin your day</h2><div class="names" id="names"></div></div></div></section>
 <style>
 #pits{background:var(--lava)}.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
 .four figure{margin:0}.four img{border-radius:16px;aspect-ratio:3/2;object-fit:cover;width:100%}.four figcaption{font:400 24px "Titan One",sans-serif;margin-top:8px}
@@ -79,26 +84,26 @@ nav a{padding:10px 18px;border-radius:99px;background:#1e1430d9;text-decoration:
 <style>
 #skins{background:var(--plum)}.row{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:28px}
 .row figure{margin:0}.row img{border-radius:16px;width:100%;aspect-ratio:1;object-fit:cover}.row figcaption{font-weight:800;margin-top:6px}
-#skins p{margin-top:22px;font-size:19px}@media(max-width:860px){.row{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:480px){.row{grid-template-columns:repeat(2,minmax(0,1fr))}.row figure:last-child{grid-column:1/-1}.row figure:last-child img{aspect-ratio:16/10;object-fit:cover;object-position:50% 12%}}
+#skins p{margin-top:22px;font-size:19px}@media(max-width:860px){.row{grid-template-columns:repeat(3,minmax(0,1fr))}.row figcaption{font-size:14px}}
 </style>
 <section class="band" id="skins"><div class="in"><h2>Lose in style</h2><div class="row" id="row"></div><p>Everything in the shop is looks only. Nothing you buy makes you better.</p></div></section>
 <style>
-#wait{background:var(--teal)}.toys{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;margin-top:28px}.toys img{border-radius:18px;width:100%;height:100%;object-fit:cover;aspect-ratio:16/10}.toys img+img{aspect-ratio:auto}
+#wait{background:var(--teal)}.toys{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;margin-top:28px}.toys img{border-radius:18px;width:100%;height:100%;object-fit:cover;aspect-ratio:16/10}.toys img:first-child{grid-row:span 2}
 #wait p{margin-top:22px;font-size:19px}@media(max-width:760px){.toys{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="wait"><div class="in"><h2>Already out? Go play</h2><div class="toys"><img src="play-room.jpg" alt="Playroom with a basketball court, a parkour course under the ceiling and a floor piano" loading="lazy"><img src="play-eggs.jpg" alt="Egg throwing range and a punch machine showing 640" loading="lazy"></div><p>Basketball, parkour, trampolines, a punch machine and eggs to throw. Or fly around as a ghost and watch the rest lose.</p></div></section>
+<section class="band" id="wait"><div class="in"><h2>Already out? Go play</h2><div class="toys"><img src="play-run.jpg" alt="A long parkour hall with three courses above a foam pit" loading="lazy"><img src="play-room.jpg" alt="Playroom with a basketball court and a floor piano" loading="lazy"><img src="play-eggs.jpg" alt="Egg throwing range and a punch machine showing 640" loading="lazy"></div><p>A whole parkour hall with three courses. Basketball, trampolines, a punch machine and eggs to throw. Or fly around as a ghost and watch the rest lose.</p></div></section>
 <div class="tape"></div>
 <style>
 footer{background:var(--night)}footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center}footer img{width:120px}footer div div{flex:1 1 260px}footer .foot{position:static;padding:0;gap:4px 20px;justify-content:flex-start}footer .foot a{background:none;padding:10px 0;text-decoration:underline}footer .foot a:hover{background:none;color:var(--sun)}
 </style>
 <footer class="band"><div class="in"><img src="logo.png" alt="Unfit for Apes logo"><div>Made by Intrusion in Belgium. In development, so pictures and numbers can still change.</div><nav class="foot"><a href="https://discord.gg/XMR5CZt9xj" target="_blank" rel="noopener">Discord</a><a href="privacy.html">Privacy</a></nav></div></footer>
 <script>{
-const modes=[["Homewreck","Smash their house. Then smash them.",""],["Blackout","Lights out. One ape is the monster.","New"],["Hot Potato","Punch someone to pass the bomb.","New"],["Glass Floor","Every tile breaks. Keep moving.","New"],["Shaky Ground","Sixteen slabs on ropes. Shove them off.",""],["Full House","Music stops, one house too few.",""],["Moving Day","Steal their sofa.",""],["Lab Coat","One ape picks the disasters.",""],["Hold It Together","One house, twelve disasters, all of you.",""],["Sinking Tower","The bottom floor is gone. Climb and punch.",""]];
+const modes=[["Homewreck", "Nine floating houses. Last one alive wins.", ""], ["Slimed", "Slime spreads by punching.", "New"], ["Crown Rush", "Hold the crown for 35 seconds.", "New"], ["Freeze", "Red light? Do not move.", "New"], ["Belt Run", "Outrun the crusher.", "New"], ["Last One Dry", "Water rises. Climb.", ""], ["Blackout", "One ape is the monster. It rips you apart.", ""], ["Hot Potato", "Punch someone to pass the bomb.", ""], ["Glass Floor", "Every tile breaks. Keep moving.", ""], ["Shaky Ground", "Sixteen slabs on ropes. Shove everyone off.", ""], ["Full House", "Music stops, one house too few.", ""], ["Moving Day", "Steal their sofa.", ""], ["Lab Coat", "One ape picks the disasters.", ""], ["Sinking Tower", "The lowest floor goes. Climb and punch.", ""]];
 document.getElementById('modes').innerHTML=modes.map(m=>`<li><h3>${m[0]}</h3><p>${m[1]}</p><span>${m[2]}</span></li>`).join('');
-const names=["Loose Bolts","Travel Size","Elevator Music","Bubble Dome","Foam Flood","Wind Tunnel","Stamp of Approval","Glove Box","Ceiling Work","Wrecking Ball","Flat Pack","Shake Table","Treadmill Test","Safety Minute","Punch Card","Weigh-In","Hiccups","Tram Straps","Hand Over Hand","Cold Snap","Dough Alarm","Bless You","Tall Story","Laundry Day","Lifetime Warranty","Kitchen Storm","Barcode Scan","Rising Pit","Pinball","Giant Roll","Robot Vacuum","Butter Floor","Moon Lunch","Big Head Day","Balloon Ride","Confetti Cannon","Lights Out","Slab Swap","Hydrant Burst"];
+const names=["Balloon Ride", "Big Head Day", "Bombs Away", "Bubble Dome", "Ceiling Work", "Cold Snap", "Confetti Cannon", "Elevator Music", "Flat Pack", "Foam Flood", "Giant Roll", "Glove Box", "House Fire", "Hydrant Burst", "Kitchen Storm", "Laser Scan", "Lift Off", "Lights Out", "Loose Bolts", "Low Gravity", "Meteor Shower", "Pinball", "Punch Card", "Rising Pit", "Shake Table", "Slab Swap", "Stamp of Approval", "Tall Story", "Thunderstorm", "Tornado", "Travel Size", "Treadmill Test", "Upside Down", "Wind Tunnel", "Wrecking Ball"];
 document.getElementById('names').innerHTML=names.map(n=>`<b>${n}</b>`).join('');
-const skins=[["crash","Crash Test"],["slime","Slime"],["ember","Ember"],["blueprint","Blueprint"],["bubblegum","Bubblegum"],["frostbite","Frostbite"],["hazard","Hazard"]];
-document.getElementById('row').innerHTML=skins.map(s=>`<figure><img src="skin-${s[0]}.jpg" width="420" height="420" alt="Ape in the ${s[1]} skin"><figcaption>${s[1]}</figcaption></figure>`).join('');
+const skins=[["melon", "Melon"], ["pizza-night", "Pizza Night"], ["x-ray", "X-Ray"], ["gold-rush", "Gold Rush"], ["moo", "Moo"], ["space-case", "Space Case"], ["rainbow-slip", "Rainbow Slip"], ["tin-can", "Tin Can"], ["tiger-bread", "Tiger Bread"], ["zebra", "Zebra"], ["lava-lamp", "Lava Lamp"], ["couch-cat", "Couch Cat"], ["marshmallow", "Marshmallow"], ["picnic", "Picnic"], ["slime", "Slime"], ["crash-test", "Crash Test"], ["ember", "Ember"], ["blueprint", "Blueprint"], ["frostbite", "Frostbite"], ["bubblegum", "Bubblegum"], ["hazard", "Hazard"]];
+document.getElementById('row').innerHTML=skins.map(s=>`<figure><img src="skin-${s[0]}.jpg" width="420" height="420" loading="lazy" alt="Ape in the ${s[1]} skin"><figcaption>${s[1]}</figcaption></figure>`).join('');
 const reel=document.getElementById('reel');let at=0;const go=d=>{const k=reel.children;at=Math.max(0,Math.min(k.length-1,at+d));reel.scrollTo({left:k[at].offsetLeft-(reel.clientWidth-k[at].clientWidth)/2,behavior:'smooth'})};
 document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
 reel.addEventListener('scrollend',()=>{const c=reel.scrollLeft+reel.clientWidth/2;at=[...reel.children].reduce((b,e,i,a)=>Math.abs(e.offsetLeft+e.clientWidth/2-c)<Math.abs(a[b].offsetLeft+a[b].clientWidth/2-c)?i:b,0)});
