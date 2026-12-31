@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Unfit for Apes</title>
-<meta name="claude:search" content="Website of Unfit for Apes, a VR party game for Meta Quest where apes with long arms try to survive in a lab that drops, floods and wrecks their houses. Shows cover art, in-game pictures, fourteen game modes, items to throw, the playroom and parkour hall, all 35 events, the pits and the skins. Purple, lava red, teal and hazard yellow cartoon look.">
+<meta name="claude:search" content="Website of Unfit for Apes, a VR party game for Meta Quest where apes with long arms try to survive in a lab that drops, floods and wrecks their houses. Shows cover art, in-game pictures, twenty-four game modes, items to throw, the playroom and parkour hall, all 35 events, the pits and the skins. Purple, lava red, teal and hazard yellow cartoon look.">
 <meta name="description" content="A VR party game for Meta Quest. You are an ape, you live in a house, and the lab wants to see what breaks first."><meta property="og:title" content="Unfit for Apes"><meta property="og:description" content="A VR party game for Meta Quest. You are an ape, you live in a house, and the lab wants to see what breaks first."><meta property="og:image" content="https://clementdeveloper.github.io/unfit-for-apes/cover.jpg"><meta property="og:url" content="https://clementdeveloper.github.io/unfit-for-apes/"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="icon.png">
 <style>
@@ -38,9 +38,16 @@ nav a{padding:10px 18px;border-radius:99px;background:#1e1430d9;text-decoration:
 <img src="shot-crown.jpg" alt="A golden ape with a big crown, three others reach for it">
 <img src="shot-slimed.jpg" alt="Three green slimed apes chase a pastel one across a lawn">
 <img src="shot-belt.jpg" alt="Apes on a conveyor belt, a huge red crusher with teeth behind them" loading="lazy">
+<img src="shot-colour.jpg" alt="Four apes crowd one blue tile while the tiles around it fall" loading="lazy">
+<img src="shot-fuse.jpg" alt="Two apes run at burning fuses around a big scared bomb" loading="lazy">
+<img src="shot-junk.jpg" alt="A TV, a bathtub and a couch with faces fall on two apes" loading="lazy">
+<img src="shot-paint.jpg" alt="Apes slap bright paint all over the floor" loading="lazy">
 <img src="shot-ships.jpg" alt="Nine small house boats on ropes above a floor of spikes" loading="lazy">
 <img src="shot-rip.jpg" alt="A burning monster ape grabs a cow-print ape in the dark" loading="lazy">
 <img src="shot-dry.jpg" alt="Apes on tall tiled pillars above rising water" loading="lazy">
+<img src="shot-copy.jpg" alt="Three apes on round pads copy the pose of the ape in the middle" loading="lazy">
+<img src="shot-sumo.jpg" alt="Apes fight in a round sumo ring with a sweeping pole" loading="lazy">
+<img src="shot-wall.jpg" alt="Three apes climb a huge wall while a TV falls past" loading="lazy">
 <img src="shot-home.jpg" alt="Three apes on the deck of a purple house boat" loading="lazy">
 <img src="shot-ball.jpg" alt="A wrecking ball next to a pink house that lost two walls" loading="lazy">
 <img src="shot-freeze.jpg" alt="Apes hold still under a red traffic light" loading="lazy">
@@ -52,7 +59,7 @@ nav a{padding:10px 18px;border-radius:99px;background:#1e1430d9;text-decoration:
 .modes h3{font-size:clamp(22px,3.4vw,32px)}.modes span{font-weight:800;color:var(--sun)}
 @media(max-width:640px){.modes li{grid-template-columns:minmax(0,1fr) auto}.modes p{grid-column:1/-1;grid-row:2}}
 </style>
-<section class="band" id="play"><div class="in"><h2>You are an ape. You have arms. That's it.</h2><p class="on">Up to 10 apes online. Jump into a room, or give your friends a code.</p><ul class="modes" id="modes"></ul></div></section>
+<section class="band" id="play"><div class="in"><h2>You are an ape. You have arms. That's it.</h2><p class="on">Up to 10 apes online. 24 modes, and the room votes. Jump into a room, or give your friends a code.</p><ul class="modes" id="modes"></ul></div></section>
 <style>
 #items{background:var(--plum)}.bad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
 .bad figure{margin:0;background:var(--night);border-radius:18px;padding:18px 18px 20px}.bad img{width:min(100%,210px);margin:auto}.bad figcaption{font:400 24px/1.1 "Titan One",sans-serif;margin-top:10px}.bad p{margin-top:4px}
@@ -98,7 +105,7 @@ footer{background:var(--night)}footer .in{display:flex;flex-wrap:wrap;gap:20px 4
 </style>
 <footer class="band"><div class="in"><img src="logo.png" alt="Unfit for Apes logo"><div>Made by Intrusion in Belgium. In development, so pictures and numbers can still change.</div><nav class="foot"><a href="https://discord.gg/XMR5CZt9xj" target="_blank" rel="noopener">Discord</a><a href="privacy.html">Privacy</a></nav></div></footer>
 <script>{
-const modes=[["Homewreck", "Nine floating houses. Last one alive wins.", ""], ["Slimed", "Slime spreads by punching.", "New"], ["Crown Rush", "Hold the crown for 35 seconds.", "New"], ["Freeze", "Red light? Do not move.", "New"], ["Belt Run", "Outrun the crusher.", "New"], ["Last One Dry", "Water rises. Climb.", ""], ["Blackout", "One ape is the monster. It rips you apart.", ""], ["Hot Potato", "Punch someone to pass the bomb.", ""], ["Glass Floor", "Every tile breaks. Keep moving.", ""], ["Shaky Ground", "Sixteen slabs on ropes. Shove everyone off.", ""], ["Full House", "Music stops, one house too few.", ""], ["Moving Day", "Steal their sofa.", ""], ["Lab Coat", "One ape picks the disasters.", ""], ["Sinking Tower", "The lowest floor goes. Climb and punch.", ""]];
+const modes=[["Homewreck", "Nine floating houses. Last one alive wins.", ""], ["Colour Drop", "One colour stays. The rest falls.", "New"], ["Junk Rain", "A piano is above you. Move.", "New"], ["Fuse Stomp", "Stomp the sparks before the bomb goes.", "New"], ["Paint War", "Slap the floor. Most paint wins.", "New"], ["Tug of War", "Grab the rope. Pull them in.", "New"], ["Tiny Sumo", "Punch them out. Jump the pole.", "New"], ["Copy Ape", "Copy the pose. Slowest gets zapped.", "New"], ["Ball Hog", "Hit giant balls into their goal.", "New"], ["Wall Race", "First to the top. Some holds are fake.", "New"], ["Memory Path", "See the path once. Then walk it.", "New"], ["Slimed", "Slime spreads by punching.", ""], ["Crown Rush", "Hold the crown for 35 seconds.", ""], ["Freeze", "Red light? Do not move.", ""], ["Belt Run", "Outrun the crusher.", ""], ["Last One Dry", "Water rises. Climb.", ""], ["Blackout", "One ape is the monster. It rips you apart.", ""], ["Hot Potato", "Punch someone to pass the bomb.", ""], ["Glass Floor", "Every tile breaks. Keep moving.", ""], ["Shaky Ground", "Sixteen slabs on ropes. Shove everyone off.", ""], ["Full House", "Music stops, one house too few.", ""], ["Moving Day", "Steal their sofa.", ""], ["Lab Coat", "One ape picks the disasters.", ""], ["Sinking Tower", "The lowest floor goes. Climb and punch.", ""]];
 document.getElementById('modes').innerHTML=modes.map(m=>`<li><h3>${m[0]}</h3><p>${m[1]}</p><span>${m[2]}</span></li>`).join('');
 const names=["Balloon Ride", "Big Head Day", "Bombs Away", "Bubble Dome", "Ceiling Work", "Cold Snap", "Confetti Cannon", "Elevator Music", "Flat Pack", "Foam Flood", "Giant Roll", "Glove Box", "House Fire", "Hydrant Burst", "Kitchen Storm", "Laser Scan", "Lift Off", "Lights Out", "Loose Bolts", "Low Gravity", "Meteor Shower", "Pinball", "Punch Card", "Rising Pit", "Shake Table", "Slab Swap", "Stamp of Approval", "Tall Story", "Thunderstorm", "Tornado", "Travel Size", "Treadmill Test", "Upside Down", "Wind Tunnel", "Wrecking Ball"];
 document.getElementById('names').innerHTML=names.map(n=>`<b>${n}</b>`).join('');
